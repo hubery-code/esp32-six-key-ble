@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Blender backups
+*.blend1
+*.blend2
+*.blend@
+
+# Arduino / PlatformIO build artifacts
+.pio/
+build/
+*.bin
+*.elf
+*.map
+*.hex
+
+# IDE / Agent metadata
+.vscode/
+.idea/
+.antigravitycli/

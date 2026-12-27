@@ -1,0 +1,36 @@
+diff --git a/BleKeyboard.h b/BleKeyboard.h
+--- a/BleKeyboard.h
++++ b/BleKeyboard.h
+@@ -1,5 +1,5 @@
+ // uncomment the following line to use NimBLE library
+-//#define USE_NIMBLE
++#define USE_NIMBLE
+ 
+ #ifndef ESP32_BLE_KEYBOARD_H
+ #define ESP32_BLE_KEYBOARD_H
+diff --git a/BleKeyboard.cpp b/BleKeyboard.cpp
+--- a/BleKeyboard.cpp
++++ b/BleKeyboard.cpp
+@@ -122,7 +122,10 @@
+ 
+ #if defined(USE_NIMBLE)
+ 
+-  BLEDevice::setSecurityAuth(true, true, true);
++  // 使用 true, false, true (开启 Bonding 和 Secure Connections，关闭 MITM)
++  // 这是最完美的“即插即用(Just Works)”配置。MITM 为 true 会导致 Windows 因无法验证密码而死循环！
++  BLEDevice::setSecurityAuth(true, false, true);
++  BLEDevice::setSecurityIOCap(BLE_HS_IO_NO_INPUT_OUTPUT);
+ 
+ #else
+ 
+@@ -540,8 +543,8 @@
+   if(ms){
+     uint64_t e = (m + (ms * 1000));
+     if(m > e){ //overflow
+-        while(esp_timer_get_time() > e) { }
++        while(esp_timer_get_time() > e) { vTaskDelay(1); }
+     }
+-    while(esp_timer_get_time() < e) {}
++    while(esp_timer_get_time() < e) { vTaskDelay(1); }
+   }
+ }

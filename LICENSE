@@ -1,0 +1,46 @@
+Dual Licensing Notice
+=====================
+
+This repository contains both software/documentation and 3D hardware models,
+which are licensed under different terms as follows:
+
+1. Firmware Source Code & Documentation
+   Paths: firmware/, docs/, README.md, enclosure/docs/
+   License: MIT License (full text below)
+
+2. 3D-Printable Enclosure Models
+   Paths: enclosure/*.3mf, enclosure/*.blend, enclosure/stl/**
+   License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+            (CC BY-NC-SA 4.0)
+            https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+3. Third-Party Components & Attributions
+   - firmware/patches/ESP32_BLE_Keyboard_0.3.2_nimble143.patch is a patch against
+     ESP32-BLE-Keyboard 0.3.2 by T-vK (https://github.com/T-vK/ESP32-BLE-Keyboard).
+     This repository does not redistribute the upstream library source itself.
+   - Runtime dependency: NimBLE-Arduino 1.4.3 by h2zero
+     (https://github.com/h2zero/NimBLE-Arduino).
+
+-------------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 Hubery
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
